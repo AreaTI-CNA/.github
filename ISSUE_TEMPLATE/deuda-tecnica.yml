@@ -1,0 +1,17 @@
+name: Deuda técnica
+description: Refactor, limpieza o hardening
+labels: ["deuda-técnica"]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué se limpia o refactoriza
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por qué
+      description: Riesgo o costo de dejarlo como está.
+    validations:
+      required: true

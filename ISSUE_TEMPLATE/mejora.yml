@@ -1,0 +1,23 @@
+name: Mejora
+description: Funcionalidad nueva o cambio de una existente
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: necesidad
+    attributes:
+      label: Qué se necesita y para quién
+    validations:
+      required: true
+  - type: textarea
+    id: aceptacion
+    attributes:
+      label: Criterios de aceptación
+      description: Cómo sabremos que está terminado.
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas
+      description: Dependencias o enlaces a issues de otros repos.
