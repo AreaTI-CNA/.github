@@ -1,5 +1,5 @@
-name: Mejora
-description: Funcionalidad nueva o cambio de una existente
+name: Funcionalidad o mejora
+description: Funcionalidad nueva (historia de usuario, requisito) o mejora de algo existente
 labels: ["enhancement"]
 body:
   - type: textarea
