@@ -3,11 +3,13 @@
 ## Flujo
 
 1. Abre un issue (o toma uno existente).
-2. Trabaja en una rama aparte. Como sugerencia: `feat/…`, `fix/…`, `chore/…`.
+2. Trabaja en una rama aparte. Como sugerencia: `feat/…`, `fix/…`, `chore/…`, y `hotfix/…` para arreglos urgentes sobre producción.
 3. Abre un PR con `Closes #n` en la descripción.
 4. Al mezclar en la rama principal, el issue se cierra solo.
 
 `Closes` solo cierra issues del mismo repo. Si el cambio toca dos repos, crea un issue por repo y enlázalos.
+
+`main` se actualiza solo por PR, sin push directo. Hoy se cumple por acuerdo: el plan actual de GitHub no permite bloquearlo en repos privados.
 
 ## Pull requests
 
