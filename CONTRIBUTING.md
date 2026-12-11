@@ -21,3 +21,17 @@ Que digan con claridad qué se hizo. El formato lo define cada proyecto.
 ## Seguridad
 
 No subas contraseñas, tokens ni archivos `.env`. Si expones un secreto, avisa y cámbialo. Más detalle en `SECURITY.md`.
+
+## Para agentes y automatizaciones
+
+Los formularios de issues solo se muestran en la web. Si creas un issue por consola o por API, sigue esta estructura a mano y asigna las etiquetas.
+
+| Tipo | Etiqueta | Secciones del cuerpo |
+|---|---|---|
+| Bug | `bug` | Pasos para reproducir, resultado esperado, resultado obtenido, entorno |
+| Funcionalidad o mejora (historia de usuario, requisito) | `enhancement` | Qué se necesita y para quién, criterios de aceptación, notas |
+| Deuda técnica | `deuda-técnica` | Qué se limpia o refactoriza, por qué |
+
+- Una tarea de una historia va como sub-issue de esa historia, con el mismo tipo.
+- Si el proyecto usa campos (Módulo, Prioridad), asígnalos en el proyecto después de crear el issue.
+- En el PR, enlaza el issue con `Closes #n`.
